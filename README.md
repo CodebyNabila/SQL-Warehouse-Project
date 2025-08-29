@@ -17,5 +17,3 @@ Python (Pandas, SQLAlchemy, Streamlit)
 SQLite (Database/Warehouse)
 
 Matplotlib / Altair (Data Visualization)
-
-📸 Sample Dashboard
